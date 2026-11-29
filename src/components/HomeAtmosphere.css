@@ -1,0 +1,433 @@
+/* These layers belong exclusively to the opening scene on Home. */
+.home-atmosphere {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+.home-atmosphere-art {
+  position: absolute;
+  inset: 0;
+}
+.home-atmosphere-toggle {
+  position: absolute;
+  top: 22px;
+  right: max(28px, calc((100% - 1320px) / 2));
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 9px 13px;
+  border: 1px solid #c4a57450;
+  border-radius: 3px;
+  background: #0d1115b8;
+  backdrop-filter: blur(8px);
+  color: #d0b485;
+  font-size: 10px;
+  letter-spacing: 0.03em;
+  pointer-events: auto;
+}
+.home-atmosphere-toggle:hover:not(:disabled) {
+  background: #252322e8;
+  border-color: #c4a57490;
+}
+.home-atmosphere-toggle:disabled {
+  color: #9c9d9d;
+  border-color: #ffffff20;
+}
+.home-fantasy-sky {
+  position: absolute;
+  inset: 0 0 48%;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent 32%, #000 53%);
+}
+.home-dragon-flight {
+  position: absolute;
+  left: 0;
+  top: 18%;
+  width: clamp(150px, 17vw, 300px);
+  color: #0c141bef;
+  filter: drop-shadow(0 1px 1px #c5c4b935);
+  will-change: transform;
+  animation: home-dragon-passage 27s linear infinite;
+  animation-delay: -13s;
+}
+.home-dragon-flight-far {
+  top: 7%;
+  width: clamp(85px, 9vw, 150px);
+  opacity: 0.52;
+  animation: home-dragon-return 34s linear infinite;
+  animation-delay: -8s;
+}
+.home-dragon-flight-distant {
+  top: 34%;
+  width: clamp(48px, 5vw, 86px);
+  opacity: 0.42;
+  animation-duration: 43s;
+  animation-delay: -23s;
+}
+.home-dragon {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.home-dragon-wing {
+  transform-box: view-box;
+  transform-origin: 167px 107px;
+}
+.home-dragon-wing-near {
+  animation: home-wing-near 2.5s ease-in-out infinite;
+}
+.home-dragon-wing-far {
+  opacity: 0.66;
+  animation: home-wing-far 2.5s ease-in-out infinite;
+}
+.home-dragon-flight-far .home-dragon {
+  transform: scaleX(-1);
+}
+.home-dragon-flight-far .home-dragon-wing {
+  animation-duration: 3.1s;
+  animation-delay: -0.8s;
+}
+.home-dragon-flight-distant .home-dragon-wing {
+  animation-duration: 2.8s;
+  animation-delay: -1.1s;
+}
+.home-wing-bone {
+  fill: none;
+  stroke: #b5b9b828;
+  stroke-width: 1;
+}
+.home-dragon-ridge {
+  fill: none;
+  stroke: #c7bbb537;
+  stroke-width: 1;
+}
+.home-dragon-fire {
+  transform-origin: 257px 76px;
+  animation: home-dragon-flame 13s ease-in-out infinite;
+}
+.home-dragon-flight-far .home-dragon-fire,
+.home-dragon-flight-distant .home-dragon-fire {
+  display: none;
+}
+.home-battlefield {
+  position: absolute;
+  right: 8%;
+  bottom: 66px;
+  width: clamp(240px, 24vw, 390px);
+  color: #0c1217;
+  filter: drop-shadow(0 0 10px #dc8a3317);
+  animation: home-battle-arrival 1.8s ease-out both;
+}
+.home-duel {
+  width: 100%;
+  display: block;
+  overflow: visible;
+}
+.home-duel-ground {
+  fill: #090d10a3;
+}
+.home-warrior {
+  transform-box: view-box;
+  transform-origin: 99px 165px;
+}
+.home-warrior-one {
+  animation: home-warrior-lunge 4.4s ease-in-out infinite;
+}
+.home-warrior-two {
+  animation: home-warrior-lunge 4.4s ease-in-out infinite;
+  animation-delay: -2.2s;
+}
+.home-warrior-cloak {
+  fill: #21191e;
+  stroke: #8d6d503b;
+  stroke-width: 0.6;
+  transform-origin: 102px 68px;
+  animation: home-cloak-wind 3.2s ease-in-out infinite alternate;
+}
+.home-warrior-two .home-warrior-cloak {
+  fill: #192731;
+  animation-delay: -1.4s;
+}
+.home-warrior-plate {
+  fill: #1d282f;
+  stroke: #b9b8a23d;
+  stroke-width: 0.8;
+}
+.home-warrior-helmet {
+  fill: #313e44;
+  stroke: #ccb58c66;
+  stroke-width: 0.7;
+}
+.home-warrior-visor {
+  fill: none;
+  stroke: #080d10;
+  stroke-width: 2.5;
+}
+.home-warrior-shield {
+  fill: #192229;
+  stroke: #b7a17c88;
+  stroke-width: 1.3;
+}
+.home-warrior-shield-line {
+  fill: none;
+  stroke: #a58a5c66;
+  stroke-width: 1.2;
+}
+.home-warrior-strike {
+  transform-origin: 113px 78px;
+  animation: home-sword-strike 4.4s ease-in-out infinite;
+}
+.home-warrior-two .home-warrior-strike {
+  animation-delay: -2.2s;
+}
+.home-warrior-sword {
+  fill: #8a969b;
+  stroke: #c7c1ad;
+  stroke-width: 0.55;
+}
+.home-warrior-hilt {
+  fill: none;
+  stroke: #b09668;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.home-warrior-trim {
+  fill: none;
+  stroke: #c0aa7a60;
+  stroke-width: 1;
+}
+.home-duel-sparks {
+  transform-origin: 177px 60px;
+  animation: home-steel-sparks 2.2s ease-out infinite;
+}
+.home-fantasy-mist {
+  position: absolute;
+  right: -10%;
+  bottom: 3%;
+  width: 80%;
+  height: 160px;
+  background: radial-gradient(ellipse, #cedce91f, transparent 68%);
+  filter: blur(14px);
+  animation: home-mist-drift 25s ease-in-out infinite alternate;
+}
+.home-fantasy-mist-two {
+  bottom: 14%;
+  right: 6%;
+  opacity: 0.45;
+  animation-delay: -12s;
+  animation-duration: 34s;
+}
+.home-fantasy-firelight {
+  position: absolute;
+  right: -12%;
+  bottom: -22%;
+  width: 60%;
+  height: 80%;
+  background: radial-gradient(ellipse, #cf5b131a, transparent 65%);
+  animation: home-firelight 5s ease-in-out infinite alternate;
+}
+.home-atmosphere-art > .realm-effects {
+  z-index: 1;
+  opacity: 0.65;
+  mask-image: linear-gradient(90deg, transparent 25%, #000 58%);
+}
+.home-atmosphere[data-paused='true'] .home-atmosphere-art,
+.home-atmosphere[data-paused='true'] .home-atmosphere-art * {
+  animation-play-state: paused !important;
+}
+@keyframes home-dragon-passage {
+  0% {
+    transform: translate3d(-300px, 20px, 0) scale(0.7);
+  }
+  45% {
+    transform: translate3d(48vw, -5px, 0) scale(1);
+  }
+  100% {
+    transform: translate3d(110vw, 15px, 0) scale(0.72);
+  }
+}
+@keyframes home-dragon-return {
+  from {
+    transform: translate3d(110vw, -5px, 0);
+  }
+  to {
+    transform: translate3d(-200px, 40px, 0);
+  }
+}
+@keyframes home-wing-near {
+  0%,
+  100% {
+    transform: rotate(-5deg) scaleY(1);
+  }
+  48% {
+    transform: rotate(13deg) scaleY(0.26);
+  }
+}
+@keyframes home-wing-far {
+  0%,
+  100% {
+    transform: rotate(8deg) scaleY(0.9);
+  }
+  48% {
+    transform: rotate(-9deg) scaleY(0.25);
+  }
+}
+@keyframes home-dragon-flame {
+  0%,
+  69%,
+  79%,
+  100% {
+    opacity: 0;
+    transform: scaleX(0.2);
+  }
+  72%,
+  75% {
+    opacity: 0.8;
+    transform: scaleX(1);
+  }
+}
+@keyframes home-warrior-lunge {
+  0%,
+  100% {
+    transform: translateX(-8px) rotate(-3deg);
+  }
+  23%,
+  33% {
+    transform: translateX(5px) rotate(5deg);
+  }
+  49%,
+  67% {
+    transform: translateX(-5px) rotate(-4deg);
+  }
+}
+@keyframes home-sword-strike {
+  0%,
+  100% {
+    transform: rotate(-22deg);
+  }
+  14% {
+    transform: rotate(-43deg);
+  }
+  25%,
+  31% {
+    transform: rotate(16deg);
+  }
+  46%,
+  66% {
+    transform: rotate(-12deg);
+  }
+  78% {
+    transform: rotate(9deg);
+  }
+}
+@keyframes home-cloak-wind {
+  from {
+    transform: skewX(-4deg);
+  }
+  to {
+    transform: skewX(8deg);
+  }
+}
+@keyframes home-steel-sparks {
+  0%,
+  42%,
+  65%,
+  100% {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  48% {
+    opacity: 0.9;
+    transform: scale(0.7);
+  }
+  60% {
+    opacity: 0;
+    transform: scale(1.4) translateY(4px);
+  }
+}
+@keyframes home-mist-drift {
+  from {
+    transform: translateX(-6%);
+  }
+  to {
+    transform: translateX(10%);
+  }
+}
+@keyframes home-firelight {
+  from {
+    opacity: 0.3;
+  }
+  to {
+    opacity: 0.85;
+  }
+}
+@keyframes home-battle-arrival {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 1000px) and (min-width: 601px) {
+  .home-battlefield {
+    right: 2%;
+    width: 265px;
+    bottom: 75px;
+  }
+}
+@media (max-width: 600px) {
+  .home-atmosphere-toggle {
+    top: 14px;
+    right: 20px;
+    min-height: 36px;
+    font-size: 8px;
+    padding: 8px 10px;
+  }
+  .home-fantasy-sky {
+    bottom: 64%;
+    mask-image: linear-gradient(0deg, transparent, #000 45%);
+  }
+  .home-dragon-flight {
+    top: 2%;
+    width: 140px;
+    animation-duration: 22s;
+    animation-delay: -12s;
+  }
+  .home-dragon-flight-far {
+    top: 8%;
+    width: 80px;
+    animation-duration: 29s;
+    animation-delay: -7s;
+  }
+  .home-dragon-flight-distant {
+    display: none;
+  }
+  .home-battlefield {
+    right: 42px;
+    bottom: 38px;
+    width: 130px;
+    opacity: 0.75;
+  }
+  .home-fantasy-mist {
+    width: 110%;
+    height: 100px;
+    bottom: 8%;
+  }
+  .home-atmosphere-art .realm-particles > span:nth-child(n + 13) {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-atmosphere-art {
+    display: none;
+  }
+  .home-atmosphere-art * {
+    animation: none !important;
+  }
+}

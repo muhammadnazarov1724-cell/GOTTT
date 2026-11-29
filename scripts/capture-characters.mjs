@@ -1,0 +1,10 @@
+import {chromium} from '@playwright/test'
+const browser=await chromium.launch({headless:true})
+const page=await browser.newPage({viewport:{width:1440,height:1100},reducedMotion:'reduce'})
+await page.goto('http://127.0.0.1:5173/characters')
+await page.locator('main h1').waitFor({state:'visible'})
+await page.evaluate(()=>document.fonts.ready)
+await page.waitForFunction(()=>Array.from(document.querySelectorAll('.character-card img')).slice(0,4).length===4&&Array.from(document.querySelectorAll('.character-card img')).slice(0,4).every(img=>img.complete&&img.naturalWidth>0))
+await page.screenshot({path:'artifacts/characters-with-series-photos.png'})
+console.log('Verified: first four character portraits decoded; gallery screenshot saved.')
+await browser.close()

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "stark",
+    "prompt": "Use case: precise-object-edit. Edit the provided cinematic fantasy scene for a website banner. Preserve its existing landscape, architecture, weather, colors, realistic film concept-art style and mood. Change only the creature framing and camera distance: PULL CAMERA BACK substantially and make the subject SMALLER, fully visible, with no anatomy cut off by ANY image edge. Subject occupies x=57% to 90% of image width and y=15% to 82% of image height, leaving generous air above, below and on the right. Keep left half as atmospheric landscape for text. Entire subject silhouette must fit within this box, including ears, horns, paws, tail and wing tips. No close-up, no portrait crop. Keep wide landscape 1536x1024. No text, no logos, no humans. Subject: silver-grey direwolf standing in three-quarter SIDE VIEW. Show the entire wolf: both ears, head, back, all four legs and paws and its complete bushy tail",
+    "path": "/Users/elida/.codex/generated_images/01a172b6-e4f5-7e10-9338-5fb2ed5e32b1/exec-d8b4cd0a-af1f-4d13-bb25-68cef5966302.png",
+    "final": "public/images/realms/stark.jpg"
+  },
+  {
+    "id": "lannister",
+    "prompt": "Use case: precise-object-edit. Edit the provided cinematic fantasy scene for a website banner. Preserve its existing landscape, architecture, weather, colors, realistic film concept-art style and mood. Change only the creature framing and camera distance: PULL CAMERA BACK substantially and make the subject SMALLER, fully visible, with no anatomy cut off by ANY image edge. Subject occupies x=57% to 90% of image width and y=15% to 82% of image height, leaving generous air above, below and on the right. Keep left half as atmospheric landscape for text. Entire subject silhouette must fit within this box, including ears, horns, paws, tail and wing tips. No close-up, no portrait crop. Keep wide landscape 1536x1024. No text, no logos, no humans. Subject: golden-maned lion standing in three-quarter SIDE VIEW. Show the entire lion: ears, mane, back, belly, all four legs and paws and its entire tail with tuft",
+    "path": "/Users/elida/.codex/generated_images/01a172b6-e4f5-7e10-9338-5fb2ed5e32b1/exec-ab4bc1fa-b11c-4cfe-94f2-1d2d7b0c4c9b.png",
+    "final": "public/images/realms/lannister.jpg"
+  },
+  {
+    "id": "targaryen",
+    "prompt": "Use case: precise-object-edit. Edit the provided cinematic fantasy scene for a website banner. Preserve its existing landscape, architecture, weather, colors, realistic film concept-art style and mood. Change only the creature framing and camera distance: PULL CAMERA BACK substantially and make the subject SMALLER, fully visible, with no anatomy cut off by ANY image edge. Subject occupies x=57% to 90% of image width and y=15% to 82% of image height, leaving generous air above, below and on the right. Keep left half as atmospheric landscape for text. Entire subject silhouette must fit within this box, including ears, horns, paws, tail and wing tips. No close-up, no portrait crop. Keep wide landscape 1536x1024. No text, no logos, no humans. Subject: black fire-breathing dragon standing on the volcanic ledge in three-quarter SIDE VIEW. Show its ENTIRE anatomy: horned head, neck, whole torso, both complete wings and wing tips, both hind feet and the entire long curling tail. Partially fold wings to fit in frame",
+    "path": "/Users/elida/.codex/generated_images/01a172b6-e4f5-7e10-9338-5fb2ed5e32b1/exec-ceb8f302-be39-4572-abae-1cf75cd69e3d.png",
+    "final": "public/images/realms/targaryen.jpg"
+  },
+  {
+    "id": "arryn",
+    "prompt": "Use case: precise-object-edit. Edit the provided cinematic fantasy scene for a website banner. Preserve its existing landscape, architecture, weather, colors, realistic film concept-art style and mood. Change only the creature framing and camera distance: PULL CAMERA BACK substantially and make the subject SMALLER, fully visible, with no anatomy cut off by ANY image edge. Subject occupies x=57% to 90% of image width and y=15% to 82% of image height, leaving generous air above, below and on the right. Keep left half as atmospheric landscape for text. Entire subject silhouette must fit within this box, including ears, horns, paws, tail and wing tips. No close-up, no portrait crop. Keep wide landscape 1536x1024. No text, no logos, no humans. Subject: white falcon on its stone perch with gracefully HALF-FOLDED wings. Show the entire bird including both complete wing tips, head, both feet and all tail feathers",
+    "path": "/Users/elida/.codex/generated_images/01a172b6-e4f5-7e10-9338-5fb2ed5e32b1/exec-31d08442-978f-4ad1-bb38-c9b353a94810.png",
+    "final": "public/images/realms/arryn.jpg"
+  },
+  {
+    "id": "greyjoy",
+    "prompt": "Use case: precise-object-edit. Edit the provided cinematic fantasy scene for a website banner. Preserve its existing landscape, architecture, weather, colors, realistic film concept-art style and mood. Change only the creature framing and camera distance: PULL CAMERA BACK substantially and make the subject SMALLER, fully visible, with no anatomy cut off by ANY image edge. Subject occupies x=57% to 90% of image width and y=15% to 82% of image height, leaving generous air above, below and on the right. Keep left half as atmospheric landscape for text. Entire subject silhouette must fit within this box, including ears, horns, paws, tail and wing tips. No close-up, no portrait crop. Keep wide landscape 1536x1024. No text, no logos, no humans. Subject: legendary kraken emerging above the storm sea, pulled back so its COMPLETE mantle/head and all curling tentacle tips fit inside the picture, the lowest arms naturally touching the water",
+    "path": "/Users/elida/.codex/generated_images/01a172b6-e4f5-7e10-9338-5fb2ed5e32b1/exec-6e968d09-57a7-43ff-9849-d4330ea6bbca.png",
+    "final": "public/images/realms/greyjoy.jpg"
+  }
+]

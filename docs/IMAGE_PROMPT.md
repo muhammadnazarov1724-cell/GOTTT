@@ -1,0 +1,7 @@
+# Фоновая иллюстрация
+
+Создана встроенным инструментом OpenAI imagegen для этого проекта. Исходный PNG: `assets/source/throne-original.png`. В приложение подключены JPEG: `public/images/throne.jpg` (1536×1024) и `public/images/throne-small.jpg` (960×640). Это авторская атмосферная иллюстрация, не официальный кадр или постер HBO. Отдельная иллюстрация для каждой обложки не заявляется: сезонные обложки используют разные кадрирования и цветовые слои.
+
+Финальный запрос:
+
+> Use case: stylized-concept. Asset type: cinematic website hero background, wide landscape 1536x1024. Primary request: an original dark cinematic fantasy illustration for a sophisticated Game of Thrones fan encyclopedia. Scene: a monumental medieval throne forged from hundreds of old swords in an ancient ruined stone hall. The throne occupies the right half and is large and detailed, with long sword blades rising high. Far background shows cold rugged mountains and drifting mist, a tiny distant silhouette of a dragon in the overcast sky. Left half is atmospheric dark charcoal negative space for white text overlay. Foreground weathered stone floor, scattered ash and embers, very subtle burgundy red light from below right. Style: photoreal cinematic matte painting, high-end film concept art, highly textured, understated, dramatic chiaroscuro, steel silver, near-black, slate blue and muted warm bronze. Composition: wide, no borders, no text, no logos, no people, no watermark. Beautiful image with readable texture in the dark areas. Intended background will be cropped to a horizontal hero.
